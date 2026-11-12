@@ -1,5 +1,6 @@
 package com.example.fcmdemo
 
+import android.Manifest
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
@@ -21,6 +22,8 @@ class MainActivity : ComponentActivity() {
         FirebaseMessaging.getInstance().token.addOnSuccessListener {
             Log.d("FCM", it)
         }
+        requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 0)
+        intent.getStringExtra("wert")?.let{wert.value = it}
         enableEdgeToEdge()
         setContent {
             MPLabLiveCodingTheme {
