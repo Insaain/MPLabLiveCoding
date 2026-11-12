@@ -1,20 +1,18 @@
-# Android Studio / Gradle
 *.iml
-.gradle/
+.gradle
 /local.properties
-/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
 .DS_Store
-/build/
-/captures/
-.externalNativeBuild/
-.cxx/
-*.apk
-*.aab
-**/build/
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
 
 # Kotlin
 .kotlin/
-
-# Firebase-Config: enthält Projekt-Keys – bewusst NICHT committen
-# (bei Bedarf auskommentieren, falls ihr sie im Repo haben wollt)
-# app/google-services.json

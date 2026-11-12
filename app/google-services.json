@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "524211203571",
+    "project_id": "mplab-fcm-demo",
+    "storage_bucket": "mplab-fcm-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524211203571:android:da137707ac000d1259b686",
+        "android_client_info": {
+          "package_name": "com.example.fcmdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSgYvyV0u3QaENdXK51IiX2BHRvYVqM-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
