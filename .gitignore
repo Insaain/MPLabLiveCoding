@@ -16,3 +16,13 @@ local.properties
 
 # Kotlin
 .kotlin/
+.idea/.gitignore
+.idea/AndroidProjectSystem.xml
+.idea/compiler.xml
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
+.idea/inspectionProfiles/Project_Default.xml
